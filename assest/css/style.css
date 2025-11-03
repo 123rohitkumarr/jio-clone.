@@ -1,0 +1,120 @@
+.container {
+  text-align: left;
+}
+.bt1 {
+  float: right;
+}
+button.btn {
+  margin-left: 9px;
+}
+.icon {
+  margin-left: 50px;
+}
+.video {
+  margin-top: 50px;
+  margin-left: 100px;
+}
+.container2 {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 50px;
+}
+.cardimg {
+  margin-top: 200px;
+  width: 600px;
+  height: 400px;
+}
+.container3 {
+  display: flex;
+  gap: 120px;
+}
+.card1 {
+  width: 400px;
+  height: 700px;
+  border-color: blue;
+  padding: 20px;
+  border: 2px solid;
+  border-radius: 3px;
+  color: blue;
+}
+.card2 {
+  width: 400px;
+  height: 700px;
+  border-color: blue;
+  padding: 20px;
+  border: 2px solid;
+  border-radius: 3px;
+  color: blue;
+}
+
+.card3 {
+  width: 400px;
+  height: 700px;
+  border-color: blue;
+  padding: 20px;
+  border: 2px solid;
+  border-radius: 3px;
+  color: blue;
+}
+.card {
+  width: 1500px;
+  height: 400px;
+  background: blue;
+  margin-left: 10px;
+  margin-right: 10px;
+  margin-bottom: 30px;
+}
+.footer {
+  background-color: #f1f1f1;
+  padding: 20px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-section {
+  flex: 1;
+  margin: 10px;
+}
+
+.footer-section h3 {
+  margin-top: 0;
+}
+
+.footer-section a {
+  display: block;
+  color: #007bff;
+  text-decoration: none;
+  margin: 5px 0;
+}
+
+.footer-section a:hover {
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding: 10px 0;
+  background-color: #ddd;
+  color: #333;
+  margin-bottom: 0px;
+}
+
+.carousel-inner2 {
+  width: 75%;
+  margin-left: 250px;
+}
+
+.carousel-slide2 {
+  width: 95%;
+}
+.button-container {
+  align-items: center;
+  justify-content: center;
+  display: flex;
+}
